@@ -10,10 +10,13 @@ while opcion != "4":
     print("3. Ver total gastado")
     print("4. Salir")
     print("============================")
-
-opcion = input("Seleccione una opcion: ")
+    
+    opcion = input("Seleccione una opcion: ")
 
 if opcion == "1":
     descripcion = input("Descripcion: ")
     categoria = input("Categoria: ")
     valor = input("Valor: ")
+
+    gastos.append([descripcion, categoria, int(valor)])
+    print('Gasto"'+ descripcion + '" registrado correctamente. ')
