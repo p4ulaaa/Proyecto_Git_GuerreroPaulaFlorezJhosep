@@ -3,7 +3,7 @@ opcion = ""
 
 while opcion != "4":
     print("==========================================")
-    print(" MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS")
+    print(" MIBOLSILLO - PAULA ver.")
     print("==========================================")
     print("1. Registrar gasto")
     print("2. Listar gastos")
