@@ -12,3 +12,8 @@ while opcion != "4":
     print("============================")
 
 opcion = input("Seleccione una opcion: ")
+
+if opcion == "1":
+    descripcion = input("Descripcion: ")
+    categoria = input("Categoria: ")
+    valor = input("Valor: ")
