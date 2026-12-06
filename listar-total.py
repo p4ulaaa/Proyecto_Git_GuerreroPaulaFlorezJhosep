@@ -11,3 +11,10 @@ def listar_gastos(gastos):
             print("Valor: $", gasto["valor"])
 
         print("===================================")
+
+def mostrar_total(gastos):
+
+    total = 0
+
+    for gasto in gastos:
+        total = total + gasto["valor"]
