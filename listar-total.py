@@ -18,3 +18,8 @@ def mostrar_total(gastos):
 
     for gasto in gastos:
         total = total + gasto["valor"]
+
+    print("\n========== TOTAL GASTADO ==========")
+    print("Gastos registrados:", len(gastos))
+    print("Total gastado: $", total)
+    print("==================================")
