@@ -9,7 +9,7 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 
 - Creacion del repositorio y añadir el colaborador
 
-- Creacion del menu desde la rama feature/registrar-gasto
+-  Creacion del menu desde la rama feature/registrar-gasto
 
 - Creacion del archivo gitignore
 
@@ -28,4 +28,9 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 | `git add` | prepara los archivos con camnbios para guardarlos en el siguiente commit |
 | `git remote add origin <url>` | conecta mi repositorio del computador con el de GitHub |
 | `git push -u origin main` | sube mi main a GitHub y la deja enlazada para despues poner git push |
-| `git add` | prepara los archivos con camnbios para guardarlos en el siguiente commit |
+| `git checkout -b feature` | crea una rama nueva, en este caso la de registrar un gasto y me pasa a ella para trabajar mi parte sin tocar la rama main |
+| `git push -u origin feature/registrar-gasto` | sube mi rama GitHub |
+| `git checkout main` | me cambia a la rama main |
+| `git pull` | me trae a mi computador lo nuevo que hay en GitHub |
+| `git merge feature/registrar-gasto` | une mi rama con main para que mi trabajo quede en la rama principal |
+| `git push` | sube mis commits a GitHub |
