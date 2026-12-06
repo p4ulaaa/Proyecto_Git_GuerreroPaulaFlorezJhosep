@@ -1,4 +1,4 @@
-from listar-total import listar_gastos, mostrar_total
+from listar_total import listar_gastos, mostrar_total
 gastos = []
 opcion = ""
 
