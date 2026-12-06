@@ -19,5 +19,11 @@ while opcion != "4":
         valor = input("Valor: ")
         gastos.append([descripcion, categoria, int(valor)])
         print('Gasto "' + descripcion + '" registrado correctamente.')
+        
+    elif opcion == "2":
+        listar_gastos(gastos)
+
+    elif opcion == "3":
+        mostrar_total(gastos)
     
     
