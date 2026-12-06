@@ -22,7 +22,7 @@ while opcion != "4":
             valor = input("Valor: ")
         try:
             numero = int(valor)
-            if numero < 0:
+            if numero > 0:
                 valido = True
             else:
                 print("El valor debe ser mayor que cero.")
