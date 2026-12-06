@@ -34,3 +34,8 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 | `git pull` | me trae a mi computador lo nuevo que hay en GitHub |
 | `git merge feature/registrar-gasto` | une mi rama con main para que mi trabajo quede en la rama principal |
 | `git push` | sube mis commits a GitHub |
+
+## NOTAS
+
+> .gitignore: le dice a Git que archivos no debe subir como `__pycache__/`
+o `.env`
