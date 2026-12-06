@@ -16,7 +16,19 @@ while opcion != "4":
     if opcion == "1":
         descripcion = input("Descripcion: ")
         categoria = input("Categoria: ")
-        valor = input("Valor: ")
+
+        valido = False
+        while valido == False:
+            valor = input("Valor: ")
+        try:
+            numero = int(valor)
+            if numero > 0:
+                valido = True
+            else:
+                print("El valor debe ser mayor que cero.")
+        except ValueError:
+            print("Escribe solo numeros.")
+            
         gastos.append([descripcion, categoria, int(valor)])
         print('Gasto "' + descripcion + '" registrado correctamente.')
     
