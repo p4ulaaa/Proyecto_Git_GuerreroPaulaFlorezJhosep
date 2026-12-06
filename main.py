@@ -1,3 +1,4 @@
+from listar-total import listar_gastos, mostrar_total
 gastos = []
 opcion = ""
 
@@ -19,7 +20,7 @@ while opcion != "4":
         valor = input("Valor: ")
         gastos.append([descripcion, categoria, int(valor)])
         print('Gasto "' + descripcion + '" registrado correctamente.')
-        
+
     elif opcion == "2":
         listar_gastos(gastos)
 
