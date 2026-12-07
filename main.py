@@ -21,14 +21,14 @@ while opcion != "4":
         valido = False
         while valido == False:
             valor = input("Valor: ")
-        try:
-            numero = int(valor)
-            if numero > 0:
-                valido = True
-            else:
-                print("El valor debe ser mayor que cero.")
-        except ValueError:
-            print("Escribe solo numeros.")
+            try:
+                numero = int(valor)
+                if numero > 0:
+                    valido = True
+                else:
+                    print("El valor debe ser mayor que cero.")
+            except ValueError:
+                print("Escribe solo numeros.")
             
         gastos.append([descripcion, categoria, int(valor)])
         print('Gasto "' + descripcion + '" registrado correctamente.')
