@@ -4,11 +4,7 @@ opcion = ""
 
 while opcion != "4":
     print("==========================================")
-<<<<<<< HEAD
     print(" MIBOLSILLO - CONTROL DE GASTOS")
-=======
-    print(" MIBOLSILLO - JHOSEP ver.")
->>>>>>> 5f05dd0da02725a56611cdb6982efb919d4711d4
     print("==========================================")
     print("1. Registrar gasto")
     print("2. Listar gastos")
