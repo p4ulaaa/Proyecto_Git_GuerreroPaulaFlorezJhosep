@@ -118,4 +118,23 @@ o `.env`
 
 ![alt text](eliminacion_ramass.png)
 
+`Push de la rama features/listar-total: `
+
+<img width="425" height="239" alt="push_rama" src="https://github.com/user-attachments/assets/bb094a22-42f4-4039-93f5-acd252ab9489" />
+
+`Commits realizados: `
+
+<img width="425" height="239" alt="commits_realizados" src="https://github.com/user-attachments/assets/bfb91b8f-3496-4a93-a308-847e379a988d" />
+
+`opcion 2 - listar gastos: `
+
+<img width="425" height="239" alt="opción2_listargastos" src="https://github.com/user-attachments/assets/f67d109b-9f56-4136-8453-d52928852dbf" />
+
+`opción 3 - mostrar total: `
+
+<img width="425" height="239" alt="opción3_mostrartotal" src="https://github.com/user-attachments/assets/d7e53555-0086-486c-b611-01281300dc7e" />
+
+`merge de feature/listar-total a main: `
+
+<img width="425" height="239" alt="merge_branch" src="https://github.com/user-attachments/assets/4c8ec6a6-a0a3-47d7-942e-7f3b34032aea" />
 
