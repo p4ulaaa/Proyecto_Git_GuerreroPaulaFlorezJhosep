@@ -39,3 +39,18 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 
 > .gitignore: le dice a Git que archivos no debe subir como `__pycache__/`
 o `.env`
+
+---
+## EVIDENCIAS
+
+ `push: `
+
+ ![Imagen git push](git_push.png)
+
+ `clone: `
+
+ ![alt text](clone_jhosep.jpeg)
+
+ 
+
+
