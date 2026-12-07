@@ -11,6 +11,10 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 
 -  Creacion del menu desde la rama feature/registrar-gasto
 
+- creacion del archivo .gitignore
+
+- creacion de la opcion de registrar gasto y su validacion
+
 - Creacion de la rama fix/validar-valor
 
 - creacion del revert
@@ -82,7 +86,7 @@ o `.env`
 
 > `revert: `
     ![alt text](revert_captura.png)
-    el error que se simulo en revert fue en la condicion de la validacion del valor en el archivo main.py
+    el error que se simulo en revert fue en la condicion de la validacion del valor en el archivo main.py y las tres ramas se unieron a main antes de eliminarse
 
 > Antes (la parte correcta): if numero > 0:
 
