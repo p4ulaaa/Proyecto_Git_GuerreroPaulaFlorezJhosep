@@ -1,9 +1,10 @@
+from listar_total import listar_gastos, mostrar_total
 gastos = []
 opcion = ""
 
 while opcion != "4":
     print("==========================================")
-    print(" MIBOLSILLO - PAULA ver.")
+    print(" MIBOLSILLO - JHOSEP ver.")
     print("==========================================")
     print("1. Registrar gasto")
     print("2. Listar gastos")
@@ -31,5 +32,11 @@ while opcion != "4":
             
         gastos.append([descripcion, categoria, int(valor)])
         print('Gasto "' + descripcion + '" registrado correctamente.')
+
+    elif opcion == "2":
+        listar_gastos(gastos)
+
+    elif opcion == "3":
+        mostrar_total(gastos)
     
     
