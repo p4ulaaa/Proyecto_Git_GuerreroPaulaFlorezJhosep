@@ -17,7 +17,21 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 
 -Jhosep Florez:
 
+- Desarrollo de la opción 2: listar los gastos registrados.
 
+- Desarrollo de la opción 3: calcular y mostrar el total de los gastos.
+
+- Creación de la rama feature/listar-total para trabajar de manera independiente.
+
+- Realización de mínimo cuatro commits utilizando los prefijos solicitados (feat:, fix:, docs:, style: y refactor:).
+
+- Realización de pruebas para verificar el funcionamiento de las opciones 2 y 3.
+
+- Subida de la rama feature/listar-total al repositorio remoto mediante GitHub.
+
+- Integración de los cambios de mi rama con la rama principal main.
+
+---
 
 ## Comandos Utilizados
 
