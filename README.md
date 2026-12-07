@@ -34,6 +34,12 @@ https://github.com/p4ulaaa/Proyecto_Git_GuerreroPaulaFlorezJhosep.git
 | `git pull` | me trae a mi computador lo nuevo que hay en GitHub |
 | `git merge feature/registrar-gasto` | une mi rama con main para que mi trabajo quede en la rama principal |
 | `git push` | sube mis commits a GitHub |
+| `git commit -m "mensaje"` | Guarda los cambios que hice con git add en el historial |
+| `git branch -M main` | asegura que mi rama principal se llame main |
+| `git log --oneline` | muestra la lista de commits, uno por linea |
+| `git status` | muestra que archivos cambiaron y cuales estan listos para guardar |
+| `git push -u origin fix/validar_valor` |sube esta rama a GitHub|
+
 
 ## NOTAS
 
