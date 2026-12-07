@@ -72,5 +72,12 @@ o `.env`
 ---
 
 
-`revert: `
+> `revert: `
     ![alt text](revert_captura.png)
+    el error que se simulo en revert fue en la condicion de la validacion del valor en el archivo main.py
+
+> Antes (la parte correcta): if numero > 0:
+
+> Despues (el error): if numero < 0:
+
+
