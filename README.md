@@ -51,6 +51,26 @@ o `.env`
 
  ![alt text](clone_jhosep.jpeg)
 
- 
+ `merge: `
+
+ ![alt text](<conectar_ una_ rama_ con_ otra.png>)
+---
+`solucion del conflicto: `
+
+- Antes de la solucion:
+     ![alt text](antes_del_conflicto.png)
+
+- Opcion elegida:
+    ![alt text](opcion_elegida.png)
+
+    > **¿Por qué se escogio esta opcion?:** 
+    porque en esta opcion se describe que es lo que hace el programa, mientras que el "JHOSEP ver." es un texto temporal y un nombre de una persona y no da a entender muy bien de que es el programa, tampoco escogimos both porque el menu quedaría con dos titulos repetidos
+
+- Despues de la solucion:
+    ![alt text](despues_del_conflicto.png)
+
+---
 
 
+`revert: `
+    ![alt text](revert_captura.png)
